@@ -2,7 +2,7 @@
 
 **Academic Banking Simulation System**
 
-A full-stack, secure, and responsive online banking management system built with **Core PHP (OOP)**, **MySQL**, **Vanilla JavaScript**, and **Pure CSS**. This project simulates real-world banking workflows, emphasizing database integrity, atomic transactions, and role-based access control.
+A Medium-stack, secure, and responsive online banking management system built with **Core PHP (OOP)**, **MySQL**, **Vanilla JavaScript**, and **Pure CSS**. This project simulates real-world banking workflows, emphasizing database integrity, atomic transactions, and role-based access control.
 
 ![PHP Version](https://img.shields.io/badge/PHP-8.2%2B-blue)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0%2B-orange)
